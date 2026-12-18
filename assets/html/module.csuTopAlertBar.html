@@ -1,0 +1,11 @@
+<div class="bar alert-bar" layout="row" layout-align="center center">
+	<span class="bar-text" ng-if="!advancedTemplate">
+		<span translate="{{messageText}}"></span>
+		<a href="{{seeMoreURL}}" target="_blank" class="arrow-link md-primoExplore-theme">
+			<span>{{seeMoreText}}</span>
+			<span class="sr-only">{{newWindowText}}</span>
+			<prm-icon external-link icon-type="svg" svg-icon-set="primo-ui" icon-definition="open-in-new"></prm-icon>
+		</a>
+	</span>
+	<span class="bar-text" ng-if="advancedTemplate" ng-bind-html="advancedTemplate"></span>
+</div>
